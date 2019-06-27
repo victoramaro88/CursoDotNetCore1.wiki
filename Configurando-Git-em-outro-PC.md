@@ -1,6 +1,6 @@
 ### **…or create a new repository on the command line**
 echo "# climatizadoraquario" >> README.md<br>
-git init
+git init <br>
 git add README.md
 git commit -m "first commit"
 git remote add origin https://github.com/victoramaro88/CursoDotNetCore1.git
