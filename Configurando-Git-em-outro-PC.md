@@ -1,5 +1,5 @@
 ### **…or create a new repository on the command line**
-echo "# climatizadoraquario" >> README.md
+echo "# climatizadoraquario" >> README.md<br>
 git init
 git add README.md
 git commit -m "first commit"
